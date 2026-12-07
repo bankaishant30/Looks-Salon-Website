@@ -42,3 +42,4 @@ Business information is based on publicly available material and has not been in
 ## Author
 
 Web Development Final Project
+Deployment refresh - December 2026
